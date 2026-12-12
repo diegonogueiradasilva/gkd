@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GKD</string>
+    <string name="companion_a11y_label">Serviço de companheiro GKD (não habilite manualmente)</string>
+    <string name="companion_a11y_desc">Gerenciado automaticamente pelo GKD. Não habilite manualmente.\n\nAjuda a automação a funcionar em alguns aplicativos e mantém o GKD em execução em segundo plano.\n\nOs recursos de acessibilidade estão desativados; apenas o serviço continua em execução, com sobrecarga mínima. Alguns aplicativos ainda podem detectar a acessibilidade como habilitada.</string>
+    <string name="privileged_a11y_label">Otimização de toque GKD (não habilite manualmente)</string>
+    <string name="privileged_a11y_desc">Gerenciado automaticamente pelo GKD. Não habilite manualmente.\n\nLê o conteúdo da tela e corresponde às regras. O serviço privilegiado realiza cliques e deslizes para reduzir a instabilidade do toque.</string>
+    <string name="a11y_desc">Clique personalizado na tela baseado em seletores avançados e regras de assinatura.\n\nUse seletores personalizados e regras de assinatura para clicar em controles em qualquer lugar da tela e criar atalhos personalizados.</string>
+    <string name="import_backup">Importar backup</string>
+    <string name="capture_snapshot">Capturar instantâneo</string>
+    <string name="debug_service">Serviço de depuração</string>
+    <string name="snapshot_button">Botão de instantâneo</string>
+    <string name="rule_match">Correspondência de regras</string>
+    <string name="record_activity">Serviço de atividade</string>
+    <string name="record_a11y_event">Serviço de evento</string>
+</resources>
