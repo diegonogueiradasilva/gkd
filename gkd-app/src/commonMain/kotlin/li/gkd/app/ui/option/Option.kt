@@ -70,8 +70,10 @@ sealed class LanguageOption(
 
     data object English : LanguageOption("en", Res.string.language_english)
 
+    data object Portuguese : LanguageOption("pt-BR", Res.string.language_portuguese)
+
     companion object {
-        val objects by lazy { listOf(FollowSystem, Chinese, English) }
+        val objects by lazy { listOf(FollowSystem, Chinese, English, Portuguese) }
     }
 }
 
