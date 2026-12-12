@@ -6,6 +6,7 @@
     <string name="language_follow_system">Follow system</string>
     <string name="language_chinese">简体中文</string>
     <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
     <string name="trigger_count_value">Triggers: %1$s</string>
     <string name="trigger_last_time">Last triggered: %1$s</string>
     <string name="trigger_count_sort">By trigger count</string>
