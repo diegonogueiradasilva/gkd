@@ -6,6 +6,7 @@
     <string name="language_follow_system">跟随系统</string>
     <string name="language_chinese">简体中文</string>
     <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
     <string name="trigger_count_value">已触发 %1$s 次</string>
     <string name="trigger_last_time">最近触发：%1$s</string>
     <string name="trigger_count_sort">按触发次数</string>
